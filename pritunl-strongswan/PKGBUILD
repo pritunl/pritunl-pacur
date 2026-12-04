@@ -21,7 +21,7 @@ targets=(
     "ubuntu-resolute"
 )
 pkgname="pritunl-strongswan"
-pkgver="6.0.7"
+pkgver="6.1.0"
 pkgrel="1"
 pkgdesc="Open Source IPsec Implementation"
 pkgdesclong=(
@@ -79,7 +79,6 @@ makedepends:yum=(
     "gettext-devel"
     "libxml2-devel"
     "pam-devel"
-    "libgcrypt-devel"
     "iptables-devel"
     "libcap-devel"
     "net-tools"
@@ -96,7 +95,6 @@ makedepends:apt=(
     "gettext"
     "libxml2-dev"
     "libpam0g-dev"
-    "libgcrypt20-dev"
     "libip4tc-dev"
     "libcap-dev"
     "libtss2-dev"
@@ -114,7 +112,6 @@ makedepends:ubuntu-bionic=(
     "gettext"
     "libxml2-dev"
     "libpam0g-dev"
-    "libgcrypt20-dev"
     "libip4tc-dev"
     "libcap-dev"
     "net-tools"
@@ -135,7 +132,7 @@ sources=(
     "${url}/strongswan-${pkgver}.tar.gz"
 )
 hashsums=(
-    "b58266a437f054fbdba90db4555e92248ed80be383ca7dc903e681e24ac1f852"
+    "d9484eea319481bda86f992fa69cbdbdd9c0d6f8b9a4bd793a7df45c0760d963"
 )
 
 build() {
@@ -154,7 +151,7 @@ build() {
         --enable-gcm \
         --enable-chapoly \
         --enable-md4 \
-        --enable-gcrypt \
+        --enable-ikev1 \
         --enable-xauth-eap \
         --enable-xauth-pam \
         --enable-xauth-noauth \
@@ -187,7 +184,6 @@ build() {
         --enable-vici \
         --enable-swanctl \
         --enable-stroke \
-        --enable-duplicheck \
         --enable-aesni \
         --enable-mgf1 \
         --disable-mysql \
