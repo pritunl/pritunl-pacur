@@ -9,7 +9,7 @@ targets=(
     "ubuntu-resolute"
 )
 pkgname="pritunl-cloud"
-pkgver="2.2.3968.76"
+pkgver="2.2.4023.49"
 pkgrel="1"
 pkgdesc="Pritunl Cloud"
 pkgdesclong=(
@@ -60,7 +60,7 @@ sources=(
     "${url}/archive/refs/tags/${pkgver}.tar.gz"
 )
 hashsums=(
-    "7c6c7fe74f0fb4e8373365c80e641aa10701f8cf3b7b52ee9529f9b6bdda54b9"
+    "c25c1bab5e0c3045f3f9c21e2304bb07ce56903abaa98e3be311a8d861cbed7e"
 )
 backup=(
     "etc/${pkgname}.json"
