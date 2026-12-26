@@ -21,7 +21,7 @@ targets=(
     "ubuntu-resolute"
 )
 pkgname="pritunl-strongswan"
-pkgver="6.1.0"
+pkgver="6.2.0"
 pkgrel="1"
 pkgdesc="Open Source IPsec Implementation"
 pkgdesclong=(
@@ -132,7 +132,7 @@ sources=(
     "${url}/strongswan-${pkgver}.tar.gz"
 )
 hashsums=(
-    "d9484eea319481bda86f992fa69cbdbdd9c0d6f8b9a4bd793a7df45c0760d963"
+    "d405b2e3e741a2b97bd12e283dc7ab92af343f6372bd73c22a4c5c9293730557"
 )
 
 build() {
