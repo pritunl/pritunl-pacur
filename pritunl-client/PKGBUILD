@@ -25,7 +25,7 @@ targets=(
     "ubuntu-stonking"
 )
 pkgname="pritunl-client"
-pkgver="1.4.4823.50"
+pkgver="1.4.4856.96"
 pkgrel="1"
 pkgdesc="Pritunl OpenVPN CLI Client"
 pkgdesclong=(
@@ -76,7 +76,7 @@ sources=(
     "${url}/archive/refs/tags/${pkgver}.tar.gz"
 )
 hashsums=(
-    "3ee7df647cd9dd1690bdacc1a7d0d42f6f5034f62fcc2bb3b3d55d00f22806ce"
+    "9d3a73aae823aea573136a9e164f7e6105debad31ca0039db1081e5ebd4d0ea0"
 )
 backup=(
     "var/log/pritunl-client.log"
